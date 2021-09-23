@@ -1,1 +1,5 @@
-[Learn about RMRK](https://url.rmrk.app/rmrkcc). [Learn about Kanaria](https://url.rmrk.app/kanariacc). [Trade the world's most advanced NFTs](https://kanaria.rmrk.app). [Trade dumb Ethereum-like NFTs](https://singular.rmrk.app). [Join us in Telegram](https://t.me/rmrkapp).
+- [Learn about RMRK](https://url.rmrk.app/rmrkcc)
+- [Learn about Kanaria](https://url.rmrk.app/kanariacc)
+- [Trade the world's most advanced NFTs](https://kanaria.rmrk.app)
+- [Trade dumb Ethereum-like NFTs](https://singular.rmrk.app)
+- [Join us in Telegram](https://t.me/rmrkapp).
