@@ -4,7 +4,7 @@ The RMRK team is looking for a full-time React / Next developer.
 
 ## About RMRK
 
-RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and released several platforms and products since. Notably, [Singular](https://singular.rmrk.app), an NFT marketplace, and [Kanaria](https://kanaria.rmrk.app), a RMRK 2.0 product demo of RMRK 2.0 technology, are chief among them, producing over 3 million USD in volume per month.
+RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and released several platforms and products since. Notably, [Singular](https://singular.rmrk.app), an NFT marketplace, and [Kanaria](https://kanaria.rmrk.app), a RMRK 2.0 product demo of RMRK 2.0 technology, together facilitate over 3 million USD in volume per month.
 
 RMRK's goal is to build the infrastructure to build awesome UX-centric things on. Thus, the RMRK Association is the steward and main developer of the open source RMRK specification, and its chief user.
 
