@@ -10,9 +10,9 @@ RMRK's goal is to build the infrastructure to build awesome UX-centric things on
 
 Ultimately, we want to see NFTs go far beyond static media, and RMRK is about making that a reality. Come unlearn and re-learn everything you know about NFTs with us!
 
-- learn more about RMRK [here](https://url.rmrk.app/rmrkcc) or [here](https://url.rmrk.app/dawn)
-- learn more about Kanaria [here](https://url.rmrk.app/kanariacc) or [here](https://url.rmrk.app/demobird)
-- learn more about $RMRK tokens [here](https://url.rmrk.app/utility) and [here](https://url.rmrk.app/distro)
+- learn more about RMRK [here](https://url.rmrk.app/rmrkcc) (video) or [here](https://url.rmrk.app/dawn) (text)
+- learn more about Kanaria [here](https://url.rmrk.app/kanariacc) (video) or [here](https://url.rmrk.app/demobird) (text)
+- learn more about $RMRK tokens [here](https://url.rmrk.app/utility) (text) and [here](https://url.rmrk.app/distro) (text)
 
 ## About the job
 
