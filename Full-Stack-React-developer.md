@@ -1,5 +1,3 @@
-# React Developer
-
 The RMRK team is looking for a full-time Full-Stack React developer.
 
 ## About RMRK
