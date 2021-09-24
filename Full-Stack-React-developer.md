@@ -30,8 +30,9 @@ _Nice to have_
 
 * Graphql/Apollo
 * PostgreSQL
-* polkadot js api
-* Solidity / Rust / Inc!
+* Familiarity with Polkadot stack (Substrate, Polkadot blockchain)
+* Polkadot JS API
+* Solidity / Rust / Ink!
 
 ### Additional info
 * **Contract type:** full-time contractor / full time employee
