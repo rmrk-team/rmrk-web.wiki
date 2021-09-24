@@ -1,4 +1,4 @@
 We want YOU to fill some of these job positions!
 
-- [React dev](React---Next-developer)
+- [React dev](Full-Stack-React-developer)
 - [Rust and/or Substrate developer](Rust-Developer)
