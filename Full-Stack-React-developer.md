@@ -28,7 +28,6 @@ _Ideally you will have..._
 
 _Nice to have_
 
-* zustand
 * Graphql/Apollo
 * PostgreSQL
 * polkadot js api
