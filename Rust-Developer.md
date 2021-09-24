@@ -1,14 +1,12 @@
-# Rust Developer
-
-The RMRK team is looking for a full-time Rust / Substrate developer.
+The RMRK team is looking for a full-time Rust developer.
 
 ## About RMRK
 
-RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and released several platforms and products since. Notably, [Singular](https://singular.rmrk.app), an NFT marketplace, and [Kanaria](https://kanaria.rmrk.app), a RMRK 2.0 product demo of RMRK 2.0 technology, together facilitate over 3 million USD in volume per month.
+RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and has released several platforms and products since. Notably, [Singular](https://singular.rmrk.app), an NFT marketplace and [Kanaria](https://kanaria.rmrk.app) an RMRK 2.0 product demo of RMRK 2.0 technology, together facilitate over 3 million USD in volume per month.
 
-RMRK's goal is to build the infrastructure to build awesome UX-centric things on. Thus, the RMRK Association is the steward and main developer of the open source RMRK specification, and its chief user.
+RMRK's goal is to build the infrastructure to build awesome UX-centric things. Thus, the RMRK Association is the steward and main developer of the open-source RMRK specification, and its chief user.
 
-Ultimately, we want to see NFTs go far beyond static media, and RMRK is about making that a reality. Come unlearn and re-learn everything you know about NFTs with us!
+Ultimately, we want to see NFTs go far beyond static media, and RMRK is about making that a reality. Come re-learn everything you know about NFTs with us!
 
 - learn more about RMRK [here](https://url.rmrk.app/rmrkcc) (video) or [here](https://url.rmrk.app/dawn) (text)
 - learn more about Kanaria [here](https://url.rmrk.app/kanariacc) (video) or [here](https://url.rmrk.app/demobird) (text)
@@ -16,6 +14,25 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 ## About the job
 
-We need a Rust developer to help us build [Substrate pallets](https://substrate.dev).
+We are looking for a Rust developer with an understanding of, or willingness to learn about, blockchains.
+
+### About you
+_Ideally you will have..._
+
+* 3+ years experience working with Rust.
+* Experience in building high-performance Rust apps.
+* Excellent communication skills, solid work ethic, and a strong desire to write efficient, scalable, and clean code.
+* Experience working in a high-paced environment.
+
+_Nice to have_
+
+* Substrate experience (see [Substrate.dev](https://substrate.dev))
+* Familiarity with Polkadot stack in general (Polkadot JS API, Kusama / Polkadot, parachains, [protocol knowledge](https://wiki.polkadot.network))
+* Solidity experience
+
+### Additional info
+* **Contract type:** full-time contractor / full time employee
+* **Salary:** Competitive day rate, plus bonuses and career growth
+* **Location:** Remote
 
 Apply via [hello@rmrk.app](mailto:hello@rmrk.app)
