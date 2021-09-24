@@ -36,7 +36,7 @@ _Nice to have_
 
 ### Additional info
 * **Contract type:** full-time contractor / full time employee
-* **Salary:** Competitive day rate, plus bonuses and career growth
+* **Salary:** Competitive rate, plus bonuses and career growth
 * **Location:** Remote
 
 Apply via [hello@rmrk.app](mailto:hello@rmrk.app)
