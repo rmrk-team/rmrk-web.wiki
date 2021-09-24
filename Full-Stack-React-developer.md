@@ -34,8 +34,8 @@ _Nice to have_
 * Solidity / Rust / Inc!
 
 ### Additional info
-* *Contract type:** full-time contractor / full time employee
-* *Salary:** Competitive day rate, plus bonuses and career growth
-* *Location:** Remote
+* **Contract type:** full-time contractor / full time employee
+* **Salary:** Competitive day rate, plus bonuses and career growth
+* **Location:** Remote
 
 Apply via [hello@rmrk.app](mailto:hello@rmrk.app)
