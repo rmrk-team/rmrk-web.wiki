@@ -16,6 +16,31 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 ## About the job
 
-If you're a React / Next dev, you already know what we might expect from you.
+We are looking for a Full-Stack Javascript developer, with strong front-end development experience. Namely React/Typescript/Next.js
+
+### About you
+_Ideally you will have..._
+
+* 4+ years experience working with JavaScript, Typescript and React.
+* Experience working with Next.js
+* Experience in building high-performance web applications.
+* Strong Experience in Typescript.
+* Understanding of CSS best practices and familiarity with CSS in JS approach (Fela, Glamor, Chakra-ui, etc).
+* Understanding and exposure to integrating REST API endpoints
+* Excellent communication skills, solid work ethic and a strong desire to write efficient, scalable and clean code.
+* Experience working in a high paced environment
+
+_Nice to have_
+
+* zustand
+* Graphql/Apollo
+* PostgreSQL
+* polkadot js api
+* Solidity / Rust / Inc!
+
+### Additional info
+**Contract type:** full-time contractor / full time employee
+**Salary:** Competitive day rate, plus bonuses and career growth
+**Location:** Remote
 
 Apply via [hello@rmrk.app](mailto:hello@rmrk.app)
