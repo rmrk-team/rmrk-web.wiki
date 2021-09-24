@@ -16,7 +16,7 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 ## About the job
 
-We are looking for a Full-Stack Javascript developer, with strong front-end development experience. Namely React/Typescript/Next.js
+We are looking for a Full-Stack Javascript developer, with a strong front-end development experience. Namely React/Typescript/Next.js
 
 ### About you
 _Ideally you will have..._
