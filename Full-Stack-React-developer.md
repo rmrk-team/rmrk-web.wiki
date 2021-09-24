@@ -19,10 +19,10 @@ We are looking for a Full-Stack Javascript developer, with a strong front-end de
 ### About you
 _Ideally you will have..._
 
-* 4+ years experience working with JavaScript, Typescript and React.
+* 5+ years experience working with JavaScript, Typescript and React.
 * Experience working with Next.js and Node.js.
-* Experience in building high-performance web applications.
 * Expert in Typescript.
+* Experience in building high-performance web applications.
 * Understanding of CSS best practices and familiarity with CSS in JS approach (Fela, Glamor, Chakra-ui, etc).
 * Excellent communication skills, solid work ethic and a strong desire to write efficient, scalable and clean code.
 * Experience working in a high paced environment.
