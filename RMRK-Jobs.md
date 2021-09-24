@@ -1,3 +1,5 @@
+![](https://imgur.com/PcItANE.png)
+
 We want YOU to fill some of these job positions!
 
 - [Full Stack React developer
