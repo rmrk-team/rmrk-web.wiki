@@ -39,4 +39,4 @@ _Nice to have_
 * **Salary:** Competitive rate, plus bonuses and career growth
 * **Location:** Remote
 
-Apply via [hello@rmrk.app](mailto:hello@rmrk.app)
+Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
