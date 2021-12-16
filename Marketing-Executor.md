@@ -10,7 +10,7 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 - learn more about RMRK [here](https://url.rmrk.app/rmrkcc) (video) or [here](https://url.rmrk.app/dawn) (text)
 - learn more about Kanaria [here](https://url.rmrk.app/kanariacc) (video) or [here](https://url.rmrk.app/demobird) (text)
-- learn more about $RMRK tokens [here](https://url.rmrk.app/utility) (text) and [here](https://url.rmrk.app/distro) (text)
+- learn more about $RMRK tokens [here](https://singular.rmrk.app/tokens)
 
 ## About the job
 
