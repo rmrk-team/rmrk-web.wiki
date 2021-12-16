@@ -23,13 +23,13 @@ _Ideally you will have..._
 
 * 3+ years experience doing social media marketing, and maybe some experience with traditional marketing.
 * Ambition.
+* Active presence / followership on Instagram, Twitter, and/or other social networks
 * Excellent communication skills, solid work ethic, and a patient and friendly personality towards total strangers.
 * Experience working in a high-paced environment.
 
 _Nice to have_
 
 * Familiarity with Polkadot stack in general (Polkadot JS API, Kusama / Polkadot, parachains, [protocol knowledge](https://wiki.polkadot.network))
-* Active presence / followership on Instagram, Twitter, and/or other social networks
 * Experience scheduling tweets and considering timezone when replying or inserting oneself into conversations
 * Using link-shorteners to track engagement, wrangling og:meta tags to make sure previews on social look good, etc.
 
