@@ -18,6 +18,13 @@ We are looking for a marketing lead with an understanding of, or willingness to 
 
 This is not a CMO job! As a small team with no marketing outfit, we need someone who ambitiously executes and takes charge rather than leads teams and delegates!
 
+Responsibilities:
+
+- manage our Instagram, Tiktok, Reddit, Facebook (?), Twitter by focusing on high impact high virality content as much as meaningful information directed at our community
+- insert RMRK tastefully into threads about NFTs, especially about NFTs needing to _do more_ because RMRK NFTs can _do more_ (subtle burns of other protocols allowed)
+- organize events (digital), giveaways, promotion campaigns, work closely with our Ambassador Lead
+- host crowdcasts when needed to facilitate e.g. panels
+
 ### About you
 _Ideally you will have..._
 
