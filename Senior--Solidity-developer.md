@@ -23,7 +23,7 @@ _Ideally you will have..._
 * Experience working with hardhat
 * Experience writing unit tests.
 * Experience analyzing gas cost and debugging solidity applications.
-* Demonstratable experience in organizing large contracts and code decoupling.
+* Demonstrable experience in organizing large contracts and code decoupling.
 * Experience with best solidity design patterns and identifying common EVM vulnerabilities
 * Excellent communication skills, solid work ethic, and a strong desire to write efficient, scalable, and clean code.
 * Experience working in a high-paced environment.
