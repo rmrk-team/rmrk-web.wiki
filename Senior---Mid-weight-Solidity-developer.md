@@ -1,4 +1,4 @@
-The RMRK team is looking for a permanent or temporary Solidity EVM developer.
+The RMRK team is looking for a permanent or temporary (minimum 3 months) Solidity EVM developer.
 
 ## About RMRK
 
