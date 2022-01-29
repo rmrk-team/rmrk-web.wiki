@@ -1,4 +1,4 @@
-The RMRK team is looking for a permanent or temporary (minimum 3 months) Solidity EVM developer.
+The RMRK team is looking for a temp (minimum 2 months) Solidity EVM developer.
 
 ## About RMRK
 
@@ -33,7 +33,7 @@ _Nice to have_
 * Experience with Moonriver/Moonbeam ecosystem
 
 ### Additional info
-* **Contract type:** We accept both a full-time contractor / full time employee and temporary contract (min 3 months)
+* **Contract type:** We accept both a full-time contractor / full time employee and temporary contract (min 2 months)
 * **Salary:** Competitive rate, plus bonuses and NFTs.
 * **Location:** Remote
 
