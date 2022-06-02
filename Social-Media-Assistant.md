@@ -17,10 +17,10 @@ We are looking for organized candidates with a creative mindset who can assist i
 The ideal candidate will report to the Marketing Manager and Community Manager.
 
 ### Responsibilities
-Assist in managing our Instagram, Tiktok, Reddit, Facebook, and Twitter by focusing on high impact high, virality content as much as meaningful information directed at our community
-Coming up with innovative ideas and concepts
-Assist with our Social Media calendar; scheduling content across our platforms
-Assist in organizing events (digital), giveaways, and promotion campaigns
+* Assist in managing our Instagram, Tiktok, Reddit, Facebook, and Twitter by focusing on high impact high, virality content as much as meaningful information directed at our community
+* Coming up with innovative ideas and concepts
+* Assist with our Social Media calendar; scheduling content across our platforms
+* Assist in organizing events (digital), giveaways, and promotion campaigns
 
 ### About you
 _Ideally you will have..._
