@@ -14,6 +14,7 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 ### About the job
 We are looking for organized candidates with a creative mindset who can assist in managing Social Media to increase engagement, grow followers, help drive traffic and expand brand awareness of RMRK worldwide. The Social Media Assistant is responsible for coordinating social channels and implementing and maintaining all Social Media platform's content strategies.
+
 The ideal candidate will report to the Marketing Manager and Community Manager.
 
 ### Responsibilities
