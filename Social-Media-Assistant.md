@@ -27,34 +27,3 @@ Contract type: Full-time, Part-time, Internship
 Salary: Competitive day rate, NFT drops and annual bonuses
 Location: Remote
 Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
-CrowdcastCrowdcast
-[A not-too-technical introduction into RMRK - Crowdcast](https://url.rmrk.app/rmrkcc)
-Register now for [RMRK.app](http://rmrk.app/) Team's event on Crowdcast, scheduled to go live on Thursday July 29, 2021 at 4:00 pm CEST.
-Date
-Thursday July 29, 2021 4:00 pm CEST
-Who
-[RMRK.app](http://rmrk.app/) Team
-https://url.rmrk.app/rmrkcc
-
-Subsocial Network
-[Dawn of the NFT Legos](https://url.rmrk.app/dawn)
-In this post, we get to know the world's most advanced NFT system. This is a set of standards beyond ERC721 or ERC1155. Beyond digital-dust-gathering assets that just sit in your wallet and die, or wait for the next hype cycle. This post will document some examples of what becomes possible with... (424 kB)
-https://url.rmrk.app/dawn
-
-CrowdcastCrowdcast
-[RMRK 2.0 Visual Walkthrough on Kanaria - Crowdcast](https://url.rmrk.app/kanariacc)
-Register now for [RMRK.app](http://rmrk.app/) Team's event on Crowdcast, scheduled to go live on Thursday September 09, 2021 at 4:00 pm CEST.
-Date
-Thursday September 09, 2021 4:00 pm CEST
-Who
-[RMRK.app](http://rmrk.app/) Team
-https://url.rmrk.app/kanariacc
-
-Subsocial Network
-[Kanaria NFT Demystified: what am I actually getting?](https://url.rmrk.app/demobird)
-Update Sept 2021: the birds have hatched. There was a live launch demo, recording can be viewed here: [url.rmrk.app/kanariacc](http://url.rmrk.app/kanariacc). Additionally, you can play with the birds live at [kanaria.rmrk.app](http://kanaria.rmrk.app/). Every bird that hatches will be shown on a card. These cards will indicate rarity (1), the number... (414 kB)
-https://url.rmrk.app/demobird
-
-Singular: Kusama-native NFTsSingular: Kusama-native NFTs
-[Singular: Kusama-native NFTs #RMRK #NFT](https://singular.rmrk.app/tokens)
-Mint and Trade Kusama and Polkadot NFTs
