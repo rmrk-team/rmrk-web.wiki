@@ -34,4 +34,5 @@ If you don't have these qualifications, the ability to demonstrate success using
 * Contract type: Full-time, Part-time, Internship
 * Salary: Competitive day rate, NFT drops and annual bonuses
 * Location: Remote
+
 Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
