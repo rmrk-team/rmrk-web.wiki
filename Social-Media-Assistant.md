@@ -23,11 +23,13 @@ Assist with our Social Media calendar; scheduling content across our platforms
 Assist in organizing events (digital), giveaways, and promotion campaigns
 
 ### About you
-Ideally you will have...
-1+ years experience working in all major social platforms, including but not limited to: Twitter, Discord, Instagram and YouTube
-Excellent communication skills, solid work ethic, and a patient and friendly personality towards total strangers
-Staying up to date on best practices and emerging trends in digital marketing and social media/meme
-Supporting with ad hoc social media projects as needed
+_Ideally you will have...
+
+* 1+ years experience working in all major social platforms, including but not limited to: Twitter, Discord, Instagram and YouTube
+* Excellent communication skills, solid work ethic, and a patient and friendly personality towards total strangers
+* Staying up to date on best practices and emerging trends in digital marketing and social media/meme
+* Supporting with ad hoc social media projects as needed
+
 If you don't have these qualifications, the ability to demonstrate success using Social Media for strategic influence, provide examples.
 
 ### Additional info
