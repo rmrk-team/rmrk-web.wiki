@@ -31,7 +31,7 @@ Supporting with ad hoc social media projects as needed
 If you don't have these qualifications, the ability to demonstrate success using Social Media for strategic influence, provide examples.
 
 ### Additional info
-Contract type: Full-time, Part-time, Internship
-Salary: Competitive day rate, NFT drops and annual bonuses
-Location: Remote
+* Contract type: Full-time, Part-time, Internship
+* Salary: Competitive day rate, NFT drops and annual bonuses
+* Location: Remote
 Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
