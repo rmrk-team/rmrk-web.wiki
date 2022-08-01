@@ -22,7 +22,7 @@ _Ideally you will have..._
 * 4+ years experience working with Typescript and React.
 * Experience working with Next.js and Node.js.
 * Experience in building high-performance web applications.
-* CSS best practices and CSS in JS approach (Chakra-UI, Fela, Glamor, etc).
+* CSS best practices and CSS in JS approach (Chakra-UI, Fela, Emotion, Glamor, etc).
 * Excellent communication skills, solid work ethic, and a strong desire to write efficient, scalable, and clean code.
 * Experience working in a high-paced environment.
 
@@ -32,11 +32,12 @@ _Nice to have_
 * PostgreSQL
 * Familiarity with Polkadot stack (Substrate, Polkadot blockchain)
 * Polkadot JS API
+* Ethers.js / wagmi / useDapp
 * Solidity / Rust / Ink!
 
 ### Additional info
 * **Contract type:** full-time contractor / full time employee
-* **Salary:** Competitive rate, plus bonuses and career growth
+* **Salary:** Up to $60,000/year, plus bonuses.
 * **Location:** Remote
 
 Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
