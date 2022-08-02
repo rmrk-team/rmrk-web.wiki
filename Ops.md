@@ -14,7 +14,9 @@ Ultimately, we want to see NFTs go far beyond static media, and RMRK is about ma
 
 ## About the job
 
-We are looking for an Ops person.
+We are looking for an Ops person to manage basic HR (pre-screening, contracts, anniversary and bonus tracking), basic legal (contracts, takedown requests), and basic administrative work (common inbox management, responding to media and HR inquiries, and more).
+
+This is a job that requires a jack-of-all-trades type of person, quick to adapt to unknown problems and able to, if not solve them, efficiently delegate to those in the team who _can_ solve them. An Ops person is doing their job well if the C-team never really hears of them, but also does not get messages about unanswered emails and messages or missed opportunities.
 
 ### About you
 
