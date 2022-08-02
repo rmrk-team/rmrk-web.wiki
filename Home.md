@@ -1,1 +1,1 @@
-Welcome to the rmrk-web wiki!
+See all RMRK Jobs [here](https://github.com/rmrk-team/rmrk-web/wiki/RMRK-Jobs).
