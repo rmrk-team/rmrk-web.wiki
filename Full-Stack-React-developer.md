@@ -37,7 +37,7 @@ _Nice to have_
 
 ### Additional info
 * **Contract type:** full-time contractor / full time employee
-* **Salary:** Up to $60,000/year, plus bonuses.
+* **Salary:** Up to $40,000 - $60,000/year, plus bonuses.
 * **Location:** Remote
 
 Apply via [jobs@rmrk.app](mailto:jobs@rmrk.app)
