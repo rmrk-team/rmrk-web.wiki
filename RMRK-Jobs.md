@@ -6,5 +6,5 @@ We want YOU to fill some of these job positions!
 ](Full-Stack-React-developer)
 - [Rust and/or Substrate developer](Rust-Developer)
 - [Solidity developer](Senior--Solidity-developer)
-- [Social Media Assistant](https://github.com/rmrk-team/rmrk-web/wiki/Social-Media-Assistant)
+- [Social Media Manager](https://github.com/rmrk-team/rmrk-web/wiki/Social-Media-Manager)
 - [Ops](https://github.com/rmrk-team/rmrk-web/wiki/Ops)
