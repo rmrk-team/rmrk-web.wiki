@@ -7,4 +7,5 @@ We want YOU to fill some of these job positions!
 - [Rust and/or Substrate developer](Rust-Developer)
 - [Solidity developer](Senior--Solidity-developer)
 - [Social Media Manager](https://github.com/rmrk-team/rmrk-web/wiki/Social-Media-Manager)
+- [Marketing Lead](https://github.com/rmrk-team/rmrk-web/wiki/Marketing-Lead)
 - [Ops](https://github.com/rmrk-team/rmrk-web/wiki/Ops)
