@@ -2,15 +2,15 @@ The RMRK team is looking for a temp (minimum 2 months) Solidity EVM developer.
 
 ## About RMRK
 
-RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and has released several platforms and products since. Notably, [Singular](https://singular.rmrk.app), an NFT marketplace and [Kanaria](https://kanaria.rmrk.app) an RMRK 2.0 product demo of RMRK 2.0 technology, together facilitate over 3 million USD in volume per month.
+RMRK is a next-generation NFT protocol of composable, evolvable, forward-compatible, multi-chain NFTs. Founded in August of 2020, the team was formally created in February 2021 and has released several platforms and products since. Notably, [Singular](https://singular.app), an NFT marketplace and [Kanaria](https://kanaria.rmrk.app) a product demo of RMRK technology, together facilitate over 3 million USD in volume per month.
 
 RMRK's goal is to build the infrastructure to build awesome UX-centric things. Thus, the RMRK Association is the steward and main developer of the open-source RMRK specification, and its chief user.
 
 Ultimately, we want to see NFTs go far beyond static media, and RMRK is about making that a reality. Come re-learn everything you know about NFTs with us!
 
-- learn more about RMRK [here](https://url.rmrk.app/rmrkcc) (video) or [here](https://url.rmrk.app/dawn) (text)
+- learn more about RMRK [here](https://url.rmrk.app/wasmconf) (video) or [here](https://url.rmrk.app/dawn) (text)
 - learn more about Kanaria [here](https://url.rmrk.app/kanariacc) (video) or [here](https://url.rmrk.app/demobird) (text)
-- learn more about $RMRK tokens [here](https://singular.rmrk.app/tokens)
+- learn more about $RMRK tokens [here](https://singular.app/tokens)
 
 ## About the job
 
